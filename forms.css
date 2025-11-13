@@ -1,0 +1,26 @@
+*{
+margin: 1%;
+padding: 1%;
+}
+body{
+    background-color: blue;
+}
+.first_section{
+    margin: 1%;
+    background-color:green;
+    color: black;
+    height: 60%;
+    width: 80%;}
+    
+
+
+ table{
+    border-collapse: collapse;
+    border:1px solid whitesmoke;
+} 
+
+.uname{
+    margin: 0 auto;
+    margin-top: 20%;
+    
+}
